@@ -1,0 +1,20 @@
+{
+  "files": {
+    "main.css": "/Reusable_banners_app/static/css/main.47faa08f.chunk.css",
+    "main.js": "/Reusable_banners_app/static/js/main.4486c182.chunk.js",
+    "main.js.map": "/Reusable_banners_app/static/js/main.4486c182.chunk.js.map",
+    "runtime-main.js": "/Reusable_banners_app/static/js/runtime-main.5b6d1134.js",
+    "runtime-main.js.map": "/Reusable_banners_app/static/js/runtime-main.5b6d1134.js.map",
+    "static/js/2.67508bfd.chunk.js": "/Reusable_banners_app/static/js/2.67508bfd.chunk.js",
+    "static/js/2.67508bfd.chunk.js.map": "/Reusable_banners_app/static/js/2.67508bfd.chunk.js.map",
+    "index.html": "/Reusable_banners_app/index.html",
+    "static/css/main.47faa08f.chunk.css.map": "/Reusable_banners_app/static/css/main.47faa08f.chunk.css.map",
+    "static/js/2.67508bfd.chunk.js.LICENSE.txt": "/Reusable_banners_app/static/js/2.67508bfd.chunk.js.LICENSE.txt"
+  },
+  "entrypoints": [
+    "static/js/runtime-main.5b6d1134.js",
+    "static/js/2.67508bfd.chunk.js",
+    "static/css/main.47faa08f.chunk.css",
+    "static/js/main.4486c182.chunk.js"
+  ]
+}
