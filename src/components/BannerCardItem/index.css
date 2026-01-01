@@ -1,0 +1,49 @@
+.card-1 {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/reusable-banners-card-1-bg.png');
+  background-size: cover;
+}
+
+.card-2 {
+  display: flex;
+  justify-content: flex-end;
+  background-image: url('https://assets.ccbp.in/frontend/react-js/reusable-banners-card-2-bg.png');
+  background-size: cover;
+}
+
+.card-3 {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  background-image: url('https://assets.ccbp.in/frontend/react-js/reusable-banners-card-3-bg.png');
+  background-size: cover;
+}
+
+/* Write your code here. */
+
+.card-container {
+  border: 3px solid #cbced2;
+  padding: 32px;
+  margin: 10px;
+}
+
+.heading {
+  color: #64748b;
+  font-family: 'Roboto';
+  font-size: 24px;
+}
+
+.paragraph {
+  color: #64748b;
+  font-family: 'Roboto';
+  font-size: 14px;
+}
+
+.button {
+  color: #326a9d;
+  font-family: 'Roboto';
+  border: #326a9d 2px solid;
+  padding: 8px;
+  border-radius: 6px;
+  font-weight: bold;
+  background-color: transparent;
+}
